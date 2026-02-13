@@ -1,0 +1,33 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#111827" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="640" height="420" rx="18" fill="#ffffff"/>
+  <rect x="26" y="24" width="588" height="372" rx="14" fill="url(#g1)"/>
+  <rect x="60" y="60" width="520" height="300" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <rect x="78" y="92" width="220" height="82" rx="10" fill="url(#g2)"/>
+  <text x="92" y="132" font-family="'Segoe UI', 'Noto Serif SC', serif" font-size="20" fill="#f8fafc">JEAOU</text>
+  <text x="92" y="158" font-family="'Segoe UI', 'Noto Serif SC', serif" font-size="13" fill="#cbd5e1">Journal</text>
+  <rect x="320" y="110" width="210" height="18" rx="9" fill="#dbeafe"/>
+  <rect x="320" y="140" width="160" height="18" rx="9" fill="#cffafe"/>
+  <rect x="320" y="170" width="180" height="18" rx="9" fill="#fef9c3"/>
+  <rect x="320" y="210" width="200" height="10" rx="5" fill="#e5e7eb"/>
+  <rect x="320" y="230" width="180" height="10" rx="5" fill="#e5e7eb"/>
+  <rect x="320" y="250" width="210" height="10" rx="5" fill="#e5e7eb"/>
+  <rect x="320" y="270" width="160" height="10" rx="5" fill="#e5e7eb"/>
+  <rect x="120" y="220" width="120" height="16" rx="8" fill="#22c55e" opacity="0.7"/>
+  <rect x="120" y="250" width="96" height="16" rx="8" fill="#2563eb" opacity="0.7"/>
+  <rect x="120" y="280" width="84" height="16" rx="8" fill="#a855f7" opacity="0.7"/>
+  <circle cx="520" cy="92" r="22" fill="#22c55e" opacity="0.15"/>
+  <circle cx="510" cy="92" r="10" fill="#22c55e"/>
+  <text x="78" y="328" font-family="'Noto Serif SC', serif" font-size="18" fill="#0f172a">Rubbish Review</text>
+  <text x="78" y="352" font-family="'Noto Serif SC', serif" font-size="14" fill="#334155">短篇研究 · 评论 · 观点 · 编辑信</text>
+</svg>
+
